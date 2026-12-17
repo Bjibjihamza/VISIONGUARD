@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+build/
+
+# Datasets and model weights (see data/README.md and docs/MODELS.md)
+data/*
+!data/README.md
+!data/plates/
+data/plates/*
+!data/plates/plate_text_final.csv
+!data/plates/test_text.csv
+weights/
+*.weights
+*.onnx
+*.pt
+*.part
+
+# Generated runtime files
+database/*.sqlite3*
+runs/
+*.log
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

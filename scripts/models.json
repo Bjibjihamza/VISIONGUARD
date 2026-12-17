@@ -1,0 +1,60 @@
+{
+  "release_base": "https://github.com/Bjibjihamza/VISIONGUARD/releases/download/v1.0.0/",
+  "upstream_zip": "https://github.com/HamzaEzzRa/MLPDR/releases/download/v1.0.0-beta/MLPDR_1.0.0-beta.zip",
+  "models": [
+    {
+      "path": "weights/detection/yolov3-detection_final.weights",
+      "purpose": "YOLOv3 licence-plate detector (MLPDR, pretrained)",
+      "size": 246305388,
+      "sha256": "a343e31068673acd38bcffda8f584a27324e6f92a85c1dd5d88c13c5ce32eff1",
+      "source": "upstream",
+      "entry": "weights/detection/yolov3-detection_final.weights",
+      "required": true
+    },
+    {
+      "path": "weights/detection/yolov3-detection.cfg",
+      "purpose": "YOLOv3 detector network definition",
+      "size": 8337,
+      "sha256": "64332d415a2f6db4ec97bafe8b1d52a683210e6463cdba05994f4cbeb2c66f5f",
+      "source": "upstream",
+      "entry": "weights/detection/yolov3-detection.cfg",
+      "required": true
+    },
+    {
+      "path": "weights/crnn/crnn_resnet18.onnx",
+      "purpose": "CNN-CTC plate reader (trained in this project), ONNX opset 11",
+      "size": 13775504,
+      "sha256": "67e9236378db6688d990c0e36eb043ce864f5ffb914bbcb0bb795c47123f2651",
+      "source": "release",
+      "asset": "crnn_resnet18.onnx",
+      "required": true
+    },
+    {
+      "path": "weights/crnn/charset.txt",
+      "purpose": "Character set of the CNN-CTC reader (10 digits + 6 Arabic letters)",
+      "size": 22,
+      "sha256": "b21ab79bf55a4d29df0172ea1e737bf28a72112feffdb5c9310cae1056fa6b98",
+      "source": "release",
+      "asset": "charset.txt",
+      "required": true
+    },
+    {
+      "path": "weights/ocr/yolov3-ocr_final.weights",
+      "purpose": "YOLOv3 character reader (MLPDR baseline, optional: --ocr yolov3, evaluation)",
+      "size": 246650028,
+      "sha256": "77f864a1ab2ba84b9165be4661c3b68b46cd1c956d8f82bfe2e7f282ff376641",
+      "source": "upstream",
+      "entry": "weights/ocr/yolov3-ocr_final.weights",
+      "required": false
+    },
+    {
+      "path": "weights/ocr/yolov3-ocr.cfg",
+      "purpose": "YOLOv3 character reader network definition (optional)",
+      "size": 9127,
+      "sha256": "40f0bd6c037d4930f5c6ad43d1f25fbfd605fd56f368397375fa609c4eb3463d",
+      "source": "upstream",
+      "entry": "weights/ocr/yolov3-ocr.cfg",
+      "required": false
+    }
+  ]
+}

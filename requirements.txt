@@ -1,0 +1,6 @@
+# Python 3.8 (Conda env: visionguard-anpr). Install only one OpenCV distribution.
+numpy==1.24.4
+opencv-python==4.8.1.78
+Pillow==10.4.0
+Flask==3.0.3
+requests==2.32.3  # scripts/e2e_check.py

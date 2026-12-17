@@ -1,0 +1,395 @@
+﻿id,crop,split,final,status,note,pass1,pass2,model
+1,train/14995886_0.png,train,30109|ب|26,accepted,pass2,30109|أ|26,30109|ب|26,70109 | ب |
+2,train/28137646_0.png,train,5570|أ|47,accepted,pass2,5570|ب|47,5570|أ|47,5570 | أ | 0
+3,train/28137661_0.png,train,45912|ب|26,accepted,pass1 + model letter,45912|ب|26,,7 | ب | 2
+4,train/28137667_0.png,train,13710|ب|33,accepted,pass1 + model letter,13710|ب|33,,170 | ب | 3
+5,train/28137725_0.png,train,47595|د|26,accepted,pass2,47595|ب|26,47595|د|26,4595 | د | 26
+6,train/28137753_0.png,train,61199|ب|26,accepted,pass1 + model letter,61199|ب|26,,| ب | 2
+7,train/28137781_0.png,train,,excluded,pass2 uncertain or unreadable,64535|ه|26,ILLISIBLE,5 | أ |
+8,train/28137798_0.png,train,10381|د|26,accepted,pass2,10381|و|26,10381|د|26,10381 | د | 26
+9,train/28137833_0.png,train,12236|ب|20,accepted,pass1 + model letter,12236|ب|20,,| ب | 0
+10,train/28137875_0.png,train,67927|أ|14,accepted,pass1 + model letter,67927|أ|14,,6797 | أ | 4
+11,train/28137901_0.png,train,56085|أ|56,accepted,pass2,56085|أ|56,56085|أ|56,5608556
+12,train/28137934_0.png,train,2593|أ|37,accepted,pass2,2593|ب|37,2593|أ|37,259 | أ | 3
+13,train/28137949_0.png,train,54205|أ|14,accepted,pass1 + model letter,54205|أ|14,,68 | أ | 1
+14,train/28137961_0.png,train,29232|ب|59,accepted,pass1 + model letter,29232|ب|59,,29232 | ب | 59
+15,train/28139124_0.png,train,775|د|26,accepted,pass2,775|و|26,775|د|26,775 | د | 26
+16,train/28139133_0.png,train,64707|أ|33,accepted,pass1 + model letter,64707|أ|33,,64707 | أ | 33
+17,train/28139143_0.png,train,4351|أ|66,accepted,pass2,4351|ه|66,4351|أ|66,6
+18,train/28139156_0.png,train,55570|ب|18,accepted,pass1 + model letter,55570|ب|18,,560 | ب | 8
+19,train/28139167_0.png,train,,excluded,pass2 uncertain or unreadable,5257|أ|13,52557|أ|1?,2571
+20,train/28139177_0.png,train,30644|أ|34,accepted,pass2,30644|أ|34,30644|أ|34,306434
+21,train/28139205_0.png,train,2419|د|26,accepted,pass1 + model letter,2419|د|26,,419 | د | 26
+22,train/28139216_0.png,train,52208|أ|57,accepted,pass1 + model letter,52208|أ|57,,5208 | أ | 57
+23,train/28139225_0.png,train,50789|ب|26,accepted,pass1 + model letter,50789|ب|26,,5089 | ب | 26
+24,train/28139233_0.png,train,32860|أ|46,accepted,pass1 + model letter,32860|أ|46,,32860 | أ | 46
+25,train/28139254_0.png,train,3294|ب|26,accepted,pass1 + model letter,3294|ب|26,,3294 | ب | 26
+26,train/28139267_0.png,train,55232|ب|26,accepted,pass1 + model letter,55232|ب|26,,5572 | ب | 26
+27,train/28139275_0.png,train,74430|ب|26,accepted,pass1 + model letter,74430|ب|26,,70 | ب | 26
+28,train/28139287_0.png,train,78433|أ|40,accepted,pass2,78433|أ|40,78433|أ|40,400
+29,train/28139296_0.png,train,32382|أ|13,accepted,pass2,32382|أ|13,32382|أ|13,3238213
+30,train/28139354_0.png,train,12385|ب|40,accepted,pass2,12385|ب|40,12385|ب|40,27590
+31,train/28139366_0.png,train,21680|د|26,accepted,pass2,21680|و|26,21680|د|26,7168026
+32,train/28139386_0.png,train,13717|د|8,accepted,pass1 + model letter,13717|د|8,,1377 | د | 8
+33,train/28139510_0.png,train,81965|ط|6,accepted,pass2,81965|ب|6,81965|ط|6,81965 | د | 6
+34,train/28139525_0.png,train,20484|ب|59,accepted,pass1 + model letter,20484|ب|59,,| ب | 59
+35,train/28139700_0.png,train,16192|ب|26,accepted,pass1 + model letter,16192|ب|26,,16192 | ب | 26
+36,train/28139885_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+37,train/28139924_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+38,train/28140090_0.png,train,16192|ب|26,accepted,pass1 + model letter,16192|ب|26,,6192 | ب | 26
+39,train/28140284_0.png,train,25900|ب|59,accepted,pass2,25900|ب|59,25900|ب|59,2900
+40,train/28147538_0.png,train,,excluded,pass2 uncertain or unreadable,653|ب|18,ILLISIBLE,
+41,train/28160973_0.png,train,51379|د|26,accepted,pass2,51379|ب|26,51379|د|26,9 | د |
+42,train/28161019_0.png,train,27962|أ|81,accepted,pass2,27982|ه|81,27962|أ|81,
+43,train/28161050_0.png,train,14572|د|26,accepted,pass2,14572|ب|25,14572|د|26,
+44,train/28161089_0.png,train,48345|أ|26,accepted,pass2,48345|ه|26,48345|أ|26,48345 | أ | 26
+45,train/28161120_0.png,train,1524|أ|27,accepted,pass1 + model letter,1524|أ|27,,152 | أ |
+46,train/28161165_0.png,train,36101|أ|14,accepted,pass1 + model letter,36101|أ|14,,6101 | أ | 14
+47,train/28161176_0.png,train,11592|ب|26,accepted,pass1 + model letter,11592|ب|26,,11592 | ب | 26
+48,train/28161190_0.png,train,,excluded,pass2 uncertain or unreadable,9937|ب|15,ILLISIBLE,9
+49,train/28161314_0.png,train,72796|أ|26,accepted,pass1 + model letter,72796|أ|26,,72796 | أ | 26
+50,train/28161345_0.png,train,53893|د|26,accepted,pass2,53893|و|26,53893|د|26,53893 | د | 76
+51,train/28161364_0.png,train,77448|ط|6,accepted,pass2,7148|ب|6,77448|ط|6,
+52,train/28161378_0.png,train,,excluded,pass2 uncertain or unreadable,65154|ب|7,36154|?|7,
+53,train/28161412_0.png,train,34564|د|26,accepted,pass2,34564|و|26,34564|د|26,3456426
+54,train/28161432_0.png,train,,excluded,pass2 uncertain or unreadable,16718|ب|8,16719|?|8,579
+55,train/28161449_0.png,train,21255|أ|26,accepted,pass2,1255|ب|26,21255|أ|26,225526
+56,train/28161557_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+57,train/28161557_1.png,train,84076|أ|26,accepted,pass2,84076|أ|26,84076|أ|26,8407626
+58,train/28162484_0.png,train,20935|ب|33,accepted,pass1 + model letter,20935|ب|33,,20935 | ب | 33
+59,train/28162499_0.png,train,26423|ه|6,accepted,pass1 + model letter,26423|ه|6,,26423 | ه | 6
+60,train/28162520_0.png,train,36169|أ|49,accepted,pass1 + model letter,36169|أ|49,,6169 | أ | 4
+61,train/28162594_0.png,train,66530|أ|7,accepted,pass1 + model letter,66530|أ|7,,66530 | أ | 7
+62,train/28162617_0.png,train,72671|ب|40,accepted,pass2,72571|ه|40,72671|ب|40,7671 | ب |
+63,train/28164787_0.png,train,,excluded,pass2 uncertain or unreadable,68104|أ|33,62101|?|13,
+64,train/28166311_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+65,train/28170008_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+66,train/28171292_0.png,train,78076|ب|40,accepted,pass1 + model letter,78076|ب|40,,78076 | ب | 40
+67,train/28179902_0.png,train,78022|أ|1,accepted,pass2,78022|أ|1,78022|أ|1,
+68,train/28182338_0.png,train,32242|أ|34,accepted,pass2,22342|ب|36,32242|أ|34,27
+69,train/28185110_0.png,train,16021|ب|40,accepted,pass1 + model letter,16021|ب|40,,16021 | ب | 0
+70,train/28185157_0.png,train,29518|أ|9,accepted,pass1 + model letter,29518|أ|9,,29518 | أ | 9
+71,train/28185168_0.png,train,29518|أ|9,accepted,pass1 + model letter,29518|أ|9,,29518 | أ | 9
+72,train/28188971_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+73,train/28189908_0.png,train,,excluded,pass2 uncertain or unreadable,32880|أ|6,ILLISIBLE,6756
+74,train/28209250_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+75,train/28212352_0.png,train,,excluded,pass2 uncertain or unreadable,26336|ب|59,26306|?|50,669
+76,train/28225186_0.png,train,45105|ه|6,accepted,pass1 + model letter,45105|ه|6,,45105 | ه | 6
+77,train/28225430_0.png,train,,excluded,pass2 uncertain or unreadable,4906|أ|35,14?74|أ|35,
+78,train/28231430_0.png,train,67633|أ|72,accepted,pass2,67633|أ|72,67633|أ|72,66337
+79,train/28231478_0.png,train,68176|أ|72,accepted,pass1 + model letter,68176|أ|72,,68176 | أ | 7
+80,train/28243111_0.png,train,13772|أ|18,accepted,pass2,13772|ب|18,13772|أ|18,17778
+81,train/28260232_0.png,train,,excluded,pass2 uncertain or unreadable,91359|ب|6,91399|?|48,
+82,train/28260494_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+83,train/28261292_0.png,train,42343|أ|49,accepted,pass1 + model letter,42343|أ|49,,434 | أ | 49
+84,train/28262819_0.png,train,11475|أ|76,accepted,pass2,11475|و|76,11475|أ|76,747576
+85,train/28263652_0.png,train,54409|أ|11,accepted,pass1 + model letter,54409|أ|11,,5400 | أ |
+86,train/28265355_0.png,train,59257|أ|14,accepted,pass1 + model letter,59257|أ|14,,5 | أ |
+87,train/28267182_0.png,train,85610|ب|40,accepted,pass2,65610|ب|40,85610|ب|40,
+88,train/28269366_0.png,train,35066|أ|9,accepted,pass2,35066|أ|9,35066|أ|9,3506619
+89,train/28281989_0.png,train,7610|د|40,accepted,pass2,7610|أ|40,7610|د|40,
+90,train/28284406_0.png,train,96823|و|1,accepted,pass2,96823|د|1,96823|و|1,9687
+91,train/28285174_0.png,train,34888|ط|6,accepted,pass2,34888|ط|6,34888|ط|6,3488856
+92,train/28285225_0.png,train,,excluded,pass2 uncertain or unreadable,14836|و|6,SPECIAL:4836 JWB,68
+93,train/28285225_1.png,train,24144|د|8,accepted,pass1 + model letter,24144|د|8,,24144 | د | 8
+94,train/28285248_0.png,train,9523|و|1,accepted,pass2,9523|أ|1,9523|و|1,
+95,train/28286789_0.png,train,14767|ب|2,accepted,pass2,14767|د|2,14767|ب|2,4767 | ب |
+96,train/28286974_0.png,train,63176|د|1,accepted,pass1 + model letter,63176|د|1,,517 | د | 1
+97,train/28287019_0.png,train,24144|د|8,accepted,pass1 + model letter,24144|د|8,,2 | د | 8
+98,train/28289489_0.png,train,61599|و|1,accepted,pass2,61599|أ|1,61599|و|1,61599 | و |
+99,train/28289553_0.png,train,46982|ب|7,accepted,pass1 + model letter,46982|ب|7,,46982 | ب | 7
+100,train/28289555_0.png,train,17349|ط|1,accepted,pass2,17349|ط|11,17349|ط|1,13941
+101,train/28290291_0.png,train,,excluded,pass2 uncertain or unreadable,1928|ب|33,13?28|أ|35,
+102,train/28301735_0.png,train,61860|أ|33,accepted,pass1 + model letter,61860|أ|33,,61860 | أ | 33
+103,train/28304929_0.png,train,,excluded,pass2 uncertain or unreadable,373|ب|18,ILLISIBLE,
+104,train/28305604_0.png,train,41669|د|1,accepted,pass1 + model letter,41669|د|1,,41669 | د | 1
+105,train/28307743_0.png,train,72338|أ|55,accepted,pass2,72338|ه|55,72338|أ|55,
+106,train/28320788_0.png,train,108|أ|74,accepted,pass2,108|أ|74,108|أ|74,087
+107,train/28320788_1.png,train,77122|و|6,accepted,pass1 + model letter,77122|و|6,,7712 | و | 6
+108,train/28320788_2.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+109,train/28323449_0.png,train,,excluded,pass2 uncertain or unreadable,1084|ه|40,1084|?|48,17545
+110,train/28323463_0.png,train,87008|ب|26,accepted,pass1 + model letter,87008|ب|26,,87008 | ب | 26
+111,train/28323485_0.png,train,,excluded,pass2 uncertain or unreadable,10555|ه|72,ILLISIBLE,
+112,train/28333301_0.png,train,37874|و|1,accepted,pass2,37876|د|1,37874|و|1,7871
+113,train/28341572_0.png,train,3125|أ|76,accepted,pass2,3125|أ|76,3125|أ|76,125776
+114,train/28342522_0.png,train,37512|ب|33,accepted,pass1 + model letter,37512|ب|33,,752 | ب |
+115,train/28344127_0.png,train,83225|ب|40,accepted,pass1 + model letter,83225|ب|40,,75 | ب |
+116,train/28345752_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+117,train/28346377_0.png,train,77242|أ|44,accepted,pass2,77242|أ|44,77242|أ|44,77224
+118,train/28346389_0.png,train,75275|أ|1,accepted,pass1 + model letter,75275|أ|1,,75775 | أ |
+119,train/28356523_0.png,train,4243|أ|77,accepted,pass2,4243|أ|77,4243|أ|77,
+120,train/28368157_0.png,train,13670|أ|74,accepted,pass2,13570|أ|74,13670|أ|74,607
+121,train/28376480_0.png,train,37605|ب|26,accepted,pass2,37605|ب|26,37605|ب|26,5750526
+122,train/28377186_0.png,train,23499|د|26,accepted,pass2,23499|ب|26,23499|د|26,3488 | د | 26
+123,train/28386429_0.png,train,,excluded,pass2 uncertain or unreadable,2695|ب|26,2695?|ب|26,26826
+124,train/28386568_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+125,train/28392562_0.png,train,82025|أ|15,accepted,pass1 + model letter,82025|أ|15,,82025 | أ | 15
+126,train/28401266_0.png,train,36797|أ|49,accepted,pass2,36797|أ|49,36797|أ|49,6 | و | 0
+127,train/28403509_0.png,train,38839|ب|33,accepted,pass2,ILLISIBLE,38839|ب|33,
+128,train/28406013_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,552?5|ب|33,
+129,train/28406721_0.png,train,72734|و|1,accepted,pass2,7274|و|1,72734|و|1,04 | أ |
+130,train/28408202_0.png,train,,excluded,pass2 uncertain or unreadable,3982|ب|8,ILLISIBLE,1
+131,train/28408215_0.png,train,47296|ب|6,accepted,pass1 + model letter,47296|ب|6,,47296 | ب | 6
+132,train/28408229_0.png,train,81104|أ|55,accepted,pass1 + model letter,81104|أ|55,,8104 | أ | 55
+133,train/28408246_0.png,train,,excluded,pass2 uncertain or unreadable,9858|أ|32,ILLISIBLE,98572
+134,train/28408312_0.png,train,81104|ب|8,accepted,pass1 + model letter,81104|ب|8,,8104 | ب | 8
+135,train/28408339_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,7351|?|40,
+136,train/28408345_0.png,train,46583|ط|6,accepted,pass2,46583|ب|6,46583|ط|6,6
+137,train/28408362_0.png,train,9129|ط|1,accepted,pass2,9129|ب|1,9129|ط|1,919 | د | 1
+138,train/28408378_0.png,train,43836|ب|72,accepted,pass1 + model letter,43836|ب|72,,43836 | ب | 72
+139,train/28408387_0.png,train,64328|و|1,accepted,pass2,64328|و|1,64328|و|1,64328 | د | 1
+140,train/28408401_0.png,train,29002|ب|37,accepted,pass1 + model letter,29002|ب|37,,| ب |
+141,train/28408418_0.png,train,61439|أ|4,accepted,pass2,51435|أ|4,61439|أ|4,
+142,train/28408425_0.png,train,21047|أ|46,accepted,pass2,21047|أ|46,21047|أ|46,
+143,train/28408427-1-_0.png,train,66729|أ|14,accepted,pass2,65723|أ|14,66729|أ|14,
+144,train/28408429-1-_0.png,train,12359|أ|22,accepted,pass2,12359|أ|2,12359|أ|22,125522
+145,train/28408442_0.png,train,43341|ب|33,accepted,pass1 + model letter,43341|ب|33,,43341 | ب |
+146,train/28408450_0.png,train,52415|ب|33,accepted,pass2,57415|د|33,52415|ب|33,
+147,train/28408475_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+148,train/28408496_0.png,train,73942|أ|55,accepted,pass2,73942|أ|55,73942|أ|55,7394255
+149,train/28408521_0.png,train,99366|ب|40,accepted,pass1 + model letter,99366|ب|40,,99366 | ب | 40
+150,train/28408555_0.png,train,,excluded,pass2 uncertain or unreadable,89666|ب|33,ILLISIBLE,966870
+151,train/28424656_0.png,train,,excluded,pass2 uncertain or unreadable,523|د|4,94790|?|40,80
+152,train/28434852_0.png,train,30425|أ|4,accepted,pass1 + model letter,30425|أ|4,,30425 | أ | 4
+153,train/28436114_0.png,train,88740|ب|40,accepted,pass1 + model letter,88740|ب|40,,874 | ب | 40
+154,train/28436471_0.png,train,10800|أ|1,accepted,pass2,10800|أ|1,10800|أ|1,5001
+155,train/28436574_0.png,train,2725|ب|40,accepted,pass1 + model letter,2725|ب|40,,2725 | ب | 40
+156,train/28441372_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+157,train/28446601_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+158,train/28456008_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+159,train/28456252_0.png,train,23619|ب|20,accepted,pass1 + model letter,23619|ب|20,,23619 | ب | 20
+160,train/28456289_0.png,train,23619|ب|20,accepted,pass1 + model letter,23619|ب|20,,2319 | ب | 20
+161,train/28459181_0.png,train,30037|د|40,accepted,pass2,30037|و|40,30037|د|40,007 | د | 0
+162,train/28459511_0.png,train,79696|ط|6,accepted,pass2,79696|ب|6,79696|ط|6,796966
+163,train/28459910_0.png,train,4278|د|1,accepted,pass1 + model letter,4278|د|1,,77 | د |
+164,train/28459981_0.png,train,28262|أ|38,accepted,pass1 + model letter,28262|أ|38,,28262 | أ | 38
+165,train/28465551_0.png,train,,excluded,pass2 uncertain or unreadable,85346|و|6,85346|?|6,7 | ب | 6
+166,train/28468913_0.png,train,,excluded,pass2 uncertain or unreadable,43070|ب|18,95303|?|40,
+167,train/28473465_0.png,train,45610|ب|72,accepted,pass1 + model letter,45610|ب|72,,45610 | ب | 72
+168,train/28481304_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+169,train/28487484_0.png,train,17539|و|1,accepted,pass2,17539|و|1,17539|و|1,7509 | أ |
+170,train/28487700_0.png,train,18163|ط|1,accepted,pass2,18163|ط|1,18163|ط|1,18163 | ه | 1
+171,train/28500986_0.png,train,43979|ب|33,accepted,pass1 + model letter,43979|ب|33,,43979 | ب | 33
+172,train/28501607_0.png,train,79259|و|1,accepted,pass2,79259|د|1,79259|و|1,9
+173,train/28510839_0.png,train,3852|د|40,accepted,pass2,3852|ب|40,3852|د|40,657 | د | 40
+174,train/28515481_0.png,train,82745|ه|1,accepted,pass1 + model letter,82745|ه|1,,82745 | ه |
+175,train/28516006_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+176,train/28516183_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+177,train/28516280_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+178,train/28543091_0.png,train,58975|د|8,accepted,pass1 + model letter,58975|د|8,,58975 | د | 8
+179,train/28543101_0.png,train,49131|أ|54,accepted,pass1 + model letter,49131|أ|54,,49131 | أ | 54
+180,train/28543374_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+181,train/28543379_0.png,train,88785|أ|13,accepted,pass2,88705|أ|1,88785|أ|13,87
+182,train/28543386_0.png,train,88785|أ|13,accepted,pass2,38785|أ|16,88785|أ|13,5579513
+183,train/28552453_0.png,train,44634|د|8,accepted,pass2,44634|د|8,44634|د|8,46348
+184,train/28554314_0.png,train,11520|ب|20,accepted,pass1 + model letter,11520|ب|20,,1620 | ب | 20
+185,train/28561190_0.png,train,6086|أ|80,accepted,pass2,5086|أ|80,6086|أ|80,6060
+186,train/28566176_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+187,train/28570289_0.png,train,17122|أ|4,accepted,pass1 + model letter,17122|أ|4,,17172 | أ | 4
+188,train/28587849_0.png,train,1364|د|6,accepted,pass1 + model letter,1364|د|6,,66 | د | 6
+189,train/28595884_0.png,train,12080|ب|59,accepted,pass1 + model letter,12080|ب|59,,2080 | ب | 59
+190,train/28595895_0.png,train,,excluded,pass2 uncertain or unreadable,88797|د|1,88797|?|1,68797 | أ |
+191,train/28598237_0.png,train,13345|أ|22,accepted,pass1 + model letter,13345|أ|22,,13345 | أ | 2
+192,train/28599389_0.png,train,46386|ب|33,accepted,pass2,65306|ب|33,46386|ب|33,
+193,train/28599758_0.png,train,21731|ب|59,accepted,pass2,21731|د|59,21731|ب|59,70719
+194,train/28610420_0.png,train,27677|د|8,accepted,pass1 + model letter,27677|د|8,,27677 | د | 8
+195,train/28610479_0.png,train,6086|أ|80,accepted,pass1 + model letter,6086|أ|80,,6086 | أ | 80
+196,train/28610484_0.png,train,6086|أ|80,accepted,pass1 + model letter,6086|أ|80,,6086 | أ | 80
+197,train/28610668_0.png,train,11231|ب|20,accepted,pass1 + model letter,11231|ب|20,,4 | ب | 20
+198,train/28610686_0.png,train,14083|ب|7,accepted,pass2,14083|ه|7,14083|ب|7,14083 | ب | 7
+199,train/28610956_0.png,train,7354|أ|80,accepted,pass1 + model letter,7354|أ|80,,735 | أ | 8
+200,train/28620787_0.png,train,32452|و|1,accepted,pass1 + model letter,32452|و|1,,32452 | و | 1
+201,train/28620831_0.png,train,32452|و|1,accepted,pass1 + model letter,32452|و|1,,452 | و |
+202,train/28628142_0.png,train,7247|د|40,accepted,pass2,7247|د|40,7247|د|40,72470
+203,train/28633833_0.png,train,12163|أ|22,accepted,pass2,278|أ|2,12163|أ|22,
+204,train/28636418_0.png,train,62963|أ|4,accepted,pass1 + model letter,62963|أ|4,,67963 | أ | 4
+205,train/28645343_0.png,train,10962|د|40,accepted,pass2,11967|د|4,10962|د|40,07
+206,train/28652545_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+207,train/28654668_0.png,train,,excluded,pass2 uncertain or unreadable,27221|أ|54,ILLISIBLE,272254
+208,train/28660591_0.png,train,36170|د|26,accepted,pass1 + model letter,36170|د|26,,71 | د | 6
+209,train/28660610_0.png,train,,excluded,pass2 uncertain or unreadable,917|ه|6,ILLISIBLE,| د |
+210,train/28661330_0.png,train,53899|ب|33,accepted,pass1 + model letter,53899|ب|33,,53899 | ب | 33
+211,train/28664558_0.png,train,,excluded,pass2 uncertain or unreadable,4644|ه|33,ILLISIBLE,6 | أ |
+212,train/28666483_0.png,train,35066|أ|9,accepted,pass2,35066|أ|9,35066|أ|9,
+213,train/28666633_0.png,train,12428|أ|84,accepted,pass2,12428|أ|64,12428|أ|84,178
+214,train/28672647_0.png,train,9309|ه|1,accepted,pass2,9309|أ|1,9309|ه|1,9309 | ه |
+215,train/28689773_0.png,train,26258|و|1,accepted,pass2,26258|ه|1,26258|و|1,26258 | د | 1
+216,train/28691448_0.png,train,,excluded,pass2 uncertain or unreadable,67523|أ|34,67523|?|34,
+217,train/28691468_0.png,train,56692|أ|34,accepted,pass2,56692|ب|34,56692|أ|34,
+218,train/28691562_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+219,train/28697312_0.png,train,44193|أ|33,accepted,pass2,44193|أ|33,44193|أ|33,3
+220,train/28697924_0.png,train,4246|أ|29,accepted,pass2,4246|أ|29,4246|أ|29,2462
+221,train/28700377_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,54180|?|33,
+222,train/28702134_0.png,train,35795|ب|7,accepted,pass1 + model letter,35795|ب|7,,35795 | ب |
+223,train/28713206_0.png,train,45884|ب|72,accepted,pass2,45884|ه|72,45884|ب|72,
+224,train/28715863_0.png,train,63363|أ|48,accepted,pass1 + model letter,63363|أ|48,,63363 | أ | 48
+225,train/28717206_0.png,train,32471|أ|9,accepted,pass1 + model letter,32471|أ|9,,32471 | أ | 9
+226,train/28733763_0.png,train,48039|و|1,accepted,pass1 + model letter,48039|و|1,,48039 | و | 1
+227,train/28743057_0.png,train,30166|أ|14,accepted,pass1 + model letter,30166|أ|14,,3066 | أ | 14
+228,train/28751339_0.png,train,1432|د|26,accepted,pass2,1432|ب|26,1432|د|26,142426
+229,train/28763436_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,51640|?|40,
+230,train/28763651_0.png,train,6039|د|40,accepted,pass1 + model letter,6039|د|40,,609 | د | 0
+231,train/28771861_0.png,train,,excluded,pass2 uncertain or unreadable,73688|أ|4,73688|?|4,73688
+232,train/28776387_0.png,train,34586|ب|33,accepted,pass2,ILLISIBLE,34586|ب|33,
+233,train/28788614_0.png,train,,excluded,pass2 uncertain or unreadable,7806|أ|34,ILLISIBLE,
+234,train/28788714_0.png,train,27013|أ|60,accepted,pass1 + model letter,27013|أ|60,,27013 | أ | 60
+235,train/28792064_0.png,train,,excluded,pass2 uncertain or unreadable,33739|ه|33,33739|?|33,337393
+236,train/28794754_0.png,train,46455|و|1,accepted,pass2,46455|أ|1,46455|و|1,
+237,train/28794840_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+238,train/28795655_0.png,train,7690|ه|6,accepted,pass1 + model letter,7690|ه|6,,769 | ه | 6
+239,train/28808261_0.png,train,16974|أ|5,accepted,pass2,16974|أ|5,16974|أ|5,16945
+240,train/28817144_0.png,train,38716|د|8,accepted,pass2,38716|ه|8,38716|د|8,38716 | أ | 8
+241,train/28817864_0.png,train,,excluded,pass2 uncertain or unreadable,57200|د|6,ILLISIBLE,| أ |  | أ |
+242,train/28913066_0.png,train,78572|أ|1,accepted,pass2,70522|أ|1,78572|أ|1,
+243,train/29008671_0.png,train,16611|ب|20,accepted,pass1 + model letter,16611|ب|20,,661 | ب | 20
+244,train/29008691_0.png,train,43960|د|8,accepted,pass2,43960|و|8,43960|د|8,439608
+245,train/29013295_0.png,train,17423|أ|51,accepted,pass2,9723|أ|5,17423|أ|51,
+246,train/29013309_0.png,train,2336|أ|56,accepted,pass1 + model letter,2336|أ|56,,2336 | أ | 56
+247,train/29013324_0.png,train,5520|أ|46,accepted,pass2,5520|أ|46,5520|أ|46,55008
+248,train/29013351_0.png,train,1015|أ|68,accepted,pass1 + model letter,1015|أ|68,,1015 | أ | 68
+249,train/29013357_0.png,train,19501|أ|1,accepted,pass2,19501|أ|1,19501|أ|1,901
+250,train/29065579_0.png,train,26496|أ|1,accepted,pass1 + model letter,26496|أ|1,,766 | أ |
+251,train/29070966-1-_0.png,train,972|و|6,accepted,pass2,972|ه|6,972|و|6,8216
+252,train/29070966_0.png,train,,excluded,pass2 uncertain or unreadable,972|أ|6,972|?|6,76
+253,train/29072984_0.png,train,49121|أ|54,accepted,pass2,49121|أ|56,49121|أ|54,4915
+254,train/29075937_0.png,train,14069|أ|68,accepted,pass2,14069|ه|68,14069|أ|68,1406968
+255,train/29086752_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+256,train/29086778_0.png,train,7529|ب|33,accepted,pass2,7529|ه|33,7529|ب|33,759 | ب | 3
+257,train/29089001_0.png,train,25904|أ|1,accepted,pass1 + model letter,25904|أ|1,,25904 | أ | 1
+258,train/29092477_0.png,train,92120|ب|40,accepted,pass2,92120|و|40,92120|ب|40,92170 | ب | 0
+259,train/29092537_0.png,train,29435|ب|33,accepted,pass1 + model letter,29435|ب|33,,29435 | ب | 33
+260,train/29096699_0.png,train,33338|ه|6,accepted,pass2,33338|ه|6,33338|ه|6,33338 | أ | 6
+261,train/29096826_0.png,train,,excluded,pass2 uncertain or unreadable,15929|أ|1,15929|?|1,51
+262,train/29097883_0.png,train,60884|أ|34,accepted,pass2,60384|و|36,60884|أ|34,44
+263,train/420123591_925103558666380_3017100633264286882_n_0.png,train,999|ط|1,accepted,pass2,999|ط|1,999|ط|1,81
+264,train/474879887_18029719742563274_2176007361993279271_n_0.png,train,7602|ب|2,accepted,pass2,7602|و|2,7602|ب|2,7602 | ب |
+265,train/474879887_18029719742563274_2176007361993279271_n_1.png,train,22222|ط|1,accepted,pass2,22222|ب|1,22222|ط|1,22
+266,train/Auto-ecole-1-_0.png,train,73866|ب|6,accepted,pass2,73866|و|6,73866|ب|6,73866 | ب | 6
+267,train/Auto-ecole-1-_1.png,train,81366|ب|6,accepted,pass2,81366|و|6,81366|ب|6,8366 | ب | 6
+268,train/auto-ecole_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+269,train/autoroute-du-maroc-berchid00885-2-1660835788_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+270,train/autoroute-du-maroc-berchid00885-2-1660835788_1.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+271,train/autoroute-du-maroc-berchid00885-2-1660835788_2.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,30717|?|40,
+272,train/downlo12ad_jpeg.rf.c920849796ab7bfa01c9078e85313f72_0.png,train,24896|ه|1,accepted,pass2,24896|أ|1,24896|ه|1,24896 | ه | 1
+273,train/downlo4ad_0.png,train,54814|و|1,accepted,pass1 + model letter,54814|و|1,,54814 | و | 1
+274,train/download_0.png,train,77143|د|6,accepted,pass1 + model letter,77143|د|6,,77143 | د | 6
+275,train/downloadddd_0.png,train,60567|ه|6,accepted,pass2,60567|و|6,60567|ه|6,6056 | ه | 6
+276,train/MA-2014-moped-42_000296_v-DL_0.png,train,,excluded,special,SPECIAL:42/000296,,
+277,train/MA-2014-moped-81_002735_r-DL-6_6_2023-176317_0.png,train,,excluded,special,SPECIAL:81/002735,,
+278,train/MA_Moped_6_Rabat_MC26_JEC_0.png,train,73069|ب|26,accepted,pass2,73069|ب|26,73069|ب|26,7266
+279,train/MA_Moped_6_Rabat_MC26_JEC_1.png,train,,excluded,special,SPECIAL:6/000941,,
+280,train/marokko14_0.png,train,9684|أ|11,accepted,pass2,9684|أ|11,9684|أ|11,| و | 84 | أ |
+281,train/marokko17_0.png,train,37189|أ|40,accepted,pass1 + model letter,37189|أ|40,,3789 | أ | 40
+282,train/marokko23_0.png,train,,excluded,pass2 uncertain or unreadable,22767|أ|44,22767|?|44,2764
+283,train/marokko37_0.png,train,97695|د|6,accepted,pass1 + model letter,97695|د|6,,97695 | د | 6
+284,train/morocco-32-_0.png,train,,excluded,special,SPECIAL:870966 WW,,
+285,train/morocco-41-_0.png,train,806|أ|87,accepted,pass1 + model letter,806|أ|87,,806 | أ | 87
+286,train/morocco-42-_0.png,train,,excluded,special,SPECIAL:CI 139-15,,
+287,train/morocco-48-_0.png,train,,excluded,special,SPECIAL:CI 54-08,,
+288,train/morocco-51-_0.png,train,30897|أ|68,accepted,pass1 + model letter,30897|أ|68,,3087 | أ | 68
+289,train/morocco-54-_0.png,train,22749|أ|81,accepted,pass1 + model letter,22749|أ|81,,2749 | أ | 8
+290,train/Morocco-6-_0.png,train,7450|أ|73,accepted,pass1 + model letter,7450|أ|73,,40 | أ | 73
+291,train/Morocco_license_plate_27549_-_34_Agadir_Inezgane_-_Ait_Melloul_0.png,train,27549|أ|34,accepted,pass2,27549|أ|34,27549|أ|34,27549034
+292,train/o9lyqyhcx4u_0.png,train,,excluded,pass2 uncertain or unreadable,87238|د|6,87238|?|6,
+293,train/OIP_jpeg.rf.068ed2ff8c2d2a20f9e44f3d0b27757f_0.png,train,6965|أ|1,accepted,pass2,6965|أ|1,6965|أ|1,696511
+294,train/T00256_0.png,train,8039|أ|4,accepted,pass2,8039|أ|4,8039|أ|4,007
+295,train/T03473_0.png,train,70678|أ|40,accepted,pass2,70678|أ|40,70678|أ|40,7067840
+296,train/T05972_0.png,train,51142|ب|1,accepted,pass2,ILLISIBLE,51142|ب|1,
+297,train/T05975_jpeg.rf.ca1d7137605a41c7f69ab89214a8911d_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+298,train/T05985_0.png,train,,excluded,pass2 uncertain or unreadable,62596|أ|26,62596|?|26,696068
+299,train/Trafic-routier-Maroc-Autoroute_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+300,train/Trafic-routier-Maroc-Autoroute_1.png,train,,excluded,pass2 uncertain or unreadable,237|أ|4,2171|?|84,
+301,train/une-scene-de-rue-dans-la-ville-de-casablanca-au-maroc-2c9e9mf_0.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+302,train/une-scene-de-rue-dans-la-ville-de-casablanca-au-maroc-2c9e9mf_1.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+303,train/une-scene-de-rue-dans-la-ville-de-casablanca-au-maroc-2c9e9mf_2.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+304,train/une-scene-de-rue-dans-la-ville-de-casablanca-au-maroc-2c9e9mf_3.png,train,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+305,train/une-scene-de-rue-dans-la-ville-de-casablanca-au-maroc-2c9e9mf_4.png,train,,excluded,pass2 uncertain or unreadable,1795|أ|51,ILLISIBLE,
+306,train/unnamed-1-_0.png,train,20776|أ|33,accepted,pass1 + model letter,20776|أ|33,,2 | أ | 07767
+307,train/unnamed-2-_0.png,train,,excluded,special,SPECIAL:4533-15 3,,
+308,train/unnamed-3-_0.png,train,15284|أ|11,accepted,pass1 + model letter,15284|أ|11,,1 | أ | 528141
+309,valid/28137703_0.png,valid,,excluded,pass2 uncertain or unreadable,35010|أ|58,ILLISIBLE,
+310,valid/28137973_0.png,valid,66544|أ|15,accepted,pass1 + model letter,66544|أ|15,,4 | أ | 15
+311,valid/28139057_0.png,valid,9715|ب|26,accepted,pass2,9715|و|26,9715|ب|26,| ب | 6
+312,valid/28139107_0.png,valid,,excluded,pass2 uncertain or unreadable,2996|أ|24,2996|?|24,6
+313,valid/28140016_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+314,valid/28160996_0.png,valid,26485|أ|26,accepted,pass2,26485|أ|26,26485|أ|26,26495726
+315,valid/28161025_0.png,valid,46467|أ|33,accepted,pass2,46487|أ|33,46467|أ|33,
+316,valid/28161099_0.png,valid,67904|ط|6,accepted,pass2,67904|ب|6,67904|ط|6,675456
+317,valid/28161386_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+318,valid/28161386_1.png,valid,48613|د|26,accepted,pass2,46613|و|26,48613|د|26,
+319,valid/28161529_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,39821|?|26,
+320,valid/28161529_1.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+321,valid/28162555_0.png,valid,65843|ب|40,accepted,pass2,65843|د|40,65843|ب|40,6
+322,valid/28164815_0.png,valid,11893|أ|74,accepted,pass1 + model letter,11893|أ|74,,189 | أ | 4
+323,valid/28171260_0.png,valid,97565|ه|1,accepted,pass1 + model letter,97565|ه|1,,9766 | ه | 1
+324,valid/28176250_0.png,valid,33363|ط|1,accepted,pass2,33363|ب|1,33363|ط|1,336
+325,valid/28179817_0.png,valid,31330|أ|73,accepted,pass1 + model letter,31330|أ|73,,31330 | أ | 73
+326,valid/28191698_0.png,valid,26453|ب|40,accepted,pass2,26453|د|40,26453|ب|40,61 | ب | 0
+327,valid/28204479_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+328,valid/28279431_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,25545|?|40,
+329,valid/28280345_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+330,valid/28287594_0.png,valid,36097|أ|73,accepted,pass1 + model letter,36097|أ|73,,36097 | أ | 73
+331,valid/28301730_0.png,valid,61860|أ|33,accepted,pass2,61860|أ|33,61860|أ|33,6186033
+332,valid/28311328_0.png,valid,54889|و|1,accepted,pass1 + model letter,54889|و|1,,54889 | و |
+333,valid/28342294_0.png,valid,34549|ب|33,accepted,pass2,ILLISIBLE,34549|ب|33,
+334,valid/28374688_0.png,valid,,excluded,pass2 uncertain or unreadable,52?5|أ|1,ILLISIBLE,
+335,valid/28377180-1-_0.png,valid,23499|د|26,accepted,pass2,23499|ب|26,23499|د|26,23499 | د | 26
+336,valid/28408259_0.png,valid,51335|أ|57,accepted,pass1 + model letter,51335|أ|57,,51335 | أ | 57
+337,valid/28408332_0.png,valid,66071|أ|48,accepted,pass2,?6071|أ|38,66071|أ|48,48
+338,valid/28408350_0.png,valid,43762|و|1,accepted,pass2,43762|و|1,43762|و|1,076 | أ |
+339,valid/28408423_0.png,valid,70271|أ|17,accepted,pass1 + model letter,70271|أ|17,,70271 | أ | 7
+340,valid/28408463_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,21696|?|34,
+341,valid/28408470_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+342,valid/28438592_0.png,valid,21404|أ|68,accepted,pass2,2140?|أ|68,21404|أ|68,1446
+343,valid/28459160_0.png,valid,1121|د|4,accepted,pass1 + model letter,1121|د|4,,4 | د | 4
+344,valid/28481322_0.png,valid,48352|ب|33,accepted,pass2,48152|و|9,48352|ب|33,| ب |
+345,valid/28501306_0.png,valid,14927|و|1,accepted,pass2,14927|و|1,14927|و|1,971
+346,valid/28509114_0.png,valid,18201|ب|26,accepted,pass1 + model letter,18201|ب|26,,80 | ب | 26
+347,valid/28516327_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+348,valid/28527563_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+349,valid/28551363_0.png,valid,49813|ب|72,accepted,pass2,49813|و|72,49813|ب|72,4983 | ب | 7
+350,valid/28552491_0.png,valid,14670|ب|40,accepted,pass2,14670|و|40,14670|ب|40,600
+351,valid/28566187_0.png,valid,39057|ب|33,accepted,pass2,39057|ب|33,39057|ب|33,079
+352,valid/28577467_0.png,valid,5889|أ|35,accepted,pass1 + model letter,5889|أ|35,,5889 | أ | 35
+353,valid/28577481_0.png,valid,5689|أ|35,accepted,pass1 + model letter,5689|أ|35,,5889 | أ | 35
+354,valid/28611521_0.png,valid,23515|ب|50,accepted,pass2,23515|و|50,23515|ب|50,255 | ب | 0
+355,valid/28614534_0.png,valid,,excluded,pass2 uncertain or unreadable,1799|ب|4,1799|?|1,
+356,valid/28628090_0.png,valid,21448|د|40,accepted,pass2,21448|ط|40,21448|د|40,2144840
+357,valid/28628159_0.png,valid,7247|د|40,accepted,pass2,7247|د|40,7247|د|40,97247940
+358,valid/28636741_0.png,valid,52537|و|1,accepted,pass2,52537|ه|1,52537|و|1,52537 | و | 1
+359,valid/28642804_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+360,valid/28645414_0.png,valid,56482|ب|40,accepted,pass2,9582|د|10,56482|ب|40,
+361,valid/28654609_0.png,valid,27221|أ|54,accepted,pass1 + model letter,27221|أ|54,,72 | أ | 54
+362,valid/28672474_0.png,valid,40847|و|6,accepted,pass1 + model letter,40847|و|6,,40847 | و | 6
+363,valid/28691474_0.png,valid,,excluded,pass2 uncertain or unreadable,58?|أ|2,ILLISIBLE,
+364,valid/28691500_0.png,valid,,excluded,pass2 uncertain or unreadable,2255|أ|1,ILLISIBLE,
+365,valid/28691541_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+366,valid/28700343_0.png,valid,,excluded,pass2 uncertain or unreadable,ILLISIBLE,ILLISIBLE,
+367,valid/28702583_0.png,valid,20500|و|6,accepted,pass2,20500|ه|6,20500|و|6,20500 | ب | 6
+368,valid/28703594_0.png,valid,9246|أ|12,accepted,pass1 + model letter,9246|أ|12,,8416 | أ | 7
+369,valid/28722585_0.png,valid,55555|ب|40,accepted,pass2,33555|و|40,55555|ب|40,5 | ب |
+370,valid/28754339_0.png,valid,25831|ب|26,accepted,pass2,25931|و|26,25831|ب|26,25831 | ب | 26
+371,valid/28763669_0.png,valid,,excluded,pass2 uncertain or unreadable,6035|ب|40,6039|?|40,
+372,valid/28791468_0.png,valid,36164|أ|9,accepted,pass2,36164|أ|9,36164|أ|9,668
+373,valid/28796971_0.png,valid,,excluded,pass2 uncertain or unreadable,19?5|أ|6,ILLISIBLE,| و |  | أ |
+374,valid/28799496_0.png,valid,87160|ب|26,accepted,pass2,87160|د|26,87160|ب|26,8716026
+375,valid/29003847_0.png,valid,,excluded,pass2 uncertain or unreadable,15929|ب|11,15929|?|1,
+376,valid/29013335_0.png,valid,84383|أ|8,accepted,pass1 + model letter,84383|أ|8,,| أ |
+377,valid/29013365_0.png,valid,7278|أ|51,accepted,pass2,7278|أ|51,7278|أ|51,7205
+378,valid/29062666_0.png,valid,79845|ه|6,accepted,pass1 + model letter,79845|ه|6,,70845 | ه | 6
+379,valid/29065744_0.png,valid,13912|ب|7,accepted,pass2,39121|ب|7,13912|ب|7,7 | أ |
+380,valid/29068822_0.png,valid,87737|ط|6,accepted,pass2,87737|ط|6,87737|ط|6,87737 | د | 6
+381,valid/29092264_0.png,valid,34388|و|1,accepted,pass2,34388|أ|1,34388|و|1,
+382,valid/MA-2014-moped-55_010171_v-DL_jpeg.rf.23c30ffed9a054ece0da0b78093783b0_0.png,valid,,excluded,special,SPECIAL:55/010171,,
+383,valid/ma_20138a42_0.png,valid,20138|أ|42,accepted,pass1 + model letter,20138|أ|42,,20138 | أ | 42
+384,valid/ma_6180-05_0.png,valid,66065|أ|13,accepted,pass2,65065|أ|33,66065|أ|13,
+385,valid/ma_a331148_0.png,valid,1148|أ|33,accepted,pass2,1148|أ|33,1148|أ|33,483
+386,valid/MA_Moped_26_Marrakech_JEC_0.png,valid,,excluded,special,SPECIAL:26/207450,,
+387,valid/marokko15_0.png,valid,37189|أ|40,accepted,pass2,37189|أ|40,37189|أ|40,371849
+388,valid/marokko40_0.png,valid,32930|د|6,accepted,pass2,32930|د|6,32930|د|6,3930 | أ | 6
+389,valid/marokko4_0.png,valid,46495|أ|1,accepted,pass1 + model letter,46495|أ|1,,46495 | أ | 1
+390,valid/morocco-38-_0.png,valid,4695|أ|32,accepted,pass1 + model letter,4695|أ|32,,| أ | 469352
+391,valid/morocco-44-_0.png,valid,45545|د|6,accepted,pass1 + model letter,45545|د|6,,45545 | د | 6
+392,valid/morocco-46-_0.png,valid,,excluded,special,SPECIAL:CI 155-05,,
+393,valid/renting-cars-morocco-guide-900x600_0.png,valid,,excluded,pass2 uncertain or unreadable,8516|د|6,80614|?|6,4 | و |
+394,valid/T05958_0.png,valid,14075|أ|10,accepted,pass2,14075|أ|10,14075|أ|10,100510
